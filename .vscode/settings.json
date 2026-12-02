@@ -1,5 +1,11 @@
 {
     "files.watcherExclude": {
         "**/target": true
+    },
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}"
+    ],
+    "terminal.integrated.env.windows": {
+        "PYTHONPATH": "${workspaceFolder}"
     }
 }
