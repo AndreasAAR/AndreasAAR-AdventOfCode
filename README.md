@@ -18,6 +18,8 @@ A lightweight standard-library-only `utils/` package lives at the repo root:
 ## 2026
 Written in Python 🐍 — https://adventofcode.com/2026/
 
+- ⚡ **Goal:** Finish Advent of Code 2026 successfully to unlock **Raichu (#026)** on my [personal Pokédex](https://andreasaar.github.io/MyWebpage/pokedex/)!
+
 | Day | Puzzle | Part 1 | Part 2 | Notes / Concepts |
 |---|---|---|---|---|
 | 01 | Dusty Shed | [pt1.py](2026/01/pt1.py) ⭐ | [pt2.py](2026/01/pt2.py) ⭐ | `Counter`, heaps (`heapq.nsmallest`), top/bottom-`k` complexity |
