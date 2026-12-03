@@ -24,6 +24,7 @@ Written in Python 🐍 — https://adventofcode.com/2026/
 |---|---|---|---|---|
 | 01 | Dusty Shed | [pt1.py](2026/01/pt1.py) ⭐ | [pt2.py](2026/01/pt2.py) ⭐ | `Counter`, heaps (`heapq.nsmallest`), top/bottom-`k` complexity |
 | 02 | Fulminating Farmland | [pt1.py](2026/02/pt1.py) ⭐ | [pt2.py](2026/02/pt2.py) ⭐ | Modular arithmetic, telescoping sums, greedy reverse-cycle ordering |
+| 03 | Foggy Forest | [pt1.py](2026/03/pt1.py) ⭐ | [pt2.py](2026/03/pt2.py) ⭐ | Sparse coordinate sets, 90° integer vector rotation, geometric bounds pruning |
 
 ---
 
